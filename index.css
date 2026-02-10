@@ -1,0 +1,79 @@
+body {
+    background-color: #0d1117;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container { width: 100%; max-width: 450px; }
+
+h1 { text-align: center; color: #58a6ff; }
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    background: #161b22;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #30363d;
+}
+
+.stat-box p { font-size: 20px; font-weight: bold; margin: 5px 0 0; }
+.present { color: #3fb950; }
+.absent { color: #f85149; }
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    background: #0d1117;
+    border: 1px solid #30363d;
+    color: white;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 15px;
+    background: #21262d;
+    color: #58a6ff;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.student-card {
+    background: #161b22;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #8b949e;
+}
+
+.btn-group button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-present { border-color: #3fb950 !important; color: #3fb950 !important; }
+.btn-absent { border-color: #f85149 !important; color: #f85149 !important; }
+
+/* Markay xaadir yihiin ama maqan yihiin */
+.is-present { border-left-color: #3fb950; background: #1a271c; }
+.is-absent { border-left-color: #f85149; background: #291a1a; }

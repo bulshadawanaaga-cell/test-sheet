@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xaadirinta Ardayda</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Xaadirinta Class-ka</h1>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span class="label">Guud</span>
+                <p id="total-students">0</p>
+            </div>
+            <div class="stat-box present">
+                <span class="label">Xaadir</span>
+                <p id="present-count">0</p>
+            </div>
+            <div class="stat-box absent">
+                <span class="label">Maqan</span>
+                <p id="absent-count">0</p>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="student-name" placeholder="Magaca Ardayga cusub...">
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <div class="student-list-container">
+            <h3>Liiska Ardayda</h3>
+            <div id="student-list">
+                <p class="empty-msg">Wali arday lama diiwaangelin.</p>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
